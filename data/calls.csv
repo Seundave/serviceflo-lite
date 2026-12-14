@@ -1,0 +1,869 @@
+call_id,started_at,duration_sec,caller_phone,agent_name,transcript
+CALL-00001,2026-10-04T14:44:00,268,555.034.1316,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 512 Rice Stream."
+CALL-00002,2026-11-21T14:20:00,237,555.512.5674,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 04786 Morrow Gateway."
+CALL-00003,2026-11-25T12:14:00,364,+1 555-627-2980,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 2431 Lisa Manor Apt. 331."
+CALL-00004,2026-11-02T14:52:00,413,(555) 783-9084,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 079 John Cape."
+CALL-00005,2026-11-25T12:08:00,171,(555) 565-4527,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 3830 William Highway Apt. 959."
+CALL-00006,2026-10-05T14:41:00,547,555.096.7054,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00007,2026-09-19T10:26:00,240,5557315851,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 42836 Hill Point Apt. 687."
+CALL-00008,2026-10-22T08:00:00,365,5556945314,Dan,"Agent (Dan): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00009,2026-11-17T10:54:00,576,555.668.8937,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00010,2026-12-06T12:45:00,250,5554680443,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 6856 Hernandez Lane."
+CALL-00011,2026-10-08T10:30:00,391,(555) 237-4740,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 733 Mathews Divide."
+CALL-00012,2026-09-22T18:07:00,536,+1 555-700-7661,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00013,2026-10-24T09:40:00,362,+1 555-009-7882,Dan,"Agent (Dan): Yeah, hello?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00014,2026-11-12T17:23:00,485,555.748.2175,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00015,2026-09-25T16:28:00,600,+1 555-280-9885,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00016,2026-10-10T17:34:00,213,(555) 146-2704,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00017,2026-11-16T09:57:00,582,555.760.3669,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00018,2026-09-22T16:29:00,375,5554238849,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00019,2026-09-20T14:22:00,125,5556945314,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00020,2026-10-02T18:46:00,490,+1 555-916-6978,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 86688 Paul Glens Apt. 517."
+CALL-00021,2026-12-08T16:08:00,416,5554919058,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 83046 Morgan Field Apt. 735."
+CALL-00022,2026-11-08T16:24:00,295,(555) 280-9885,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00023,2026-09-29T08:51:00,489,5552941318,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00024,2026-09-22T10:32:00,356,(555) 764-8350,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 33173 Randy Garden Suite 467."
+CALL-00025,2026-11-06T12:17:00,122,(555) 433-0365,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00026,2026-12-06T18:24:00,597,+1 555-944-0640,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00027,2026-11-22T15:15:00,290,+1 555-293-1839,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 4587 Garcia Stravenue Suite 535."
+CALL-00028,2026-12-06T09:59:00,520,+1 555-465-8404,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 0932 Jose Prairie Suite 423."
+CALL-00029,2026-12-09T16:13:00,550,(555) 386-9222,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 69378 Scott View Suite 772."
+CALL-00030,2026-11-04T11:35:00,389,+1 555-738-2997,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00031,2026-11-17T15:06:00,540,+1 555-491-9058,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 28728 Alexandria Villages Apt. 006."
+CALL-00032,2026-10-03T08:16:00,487,+1 555-745-2991,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 312 Jeffery Motorway."
+CALL-00033,2026-12-06T15:29:00,232,+1 555-773-5158,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00034,2026-11-23T18:03:00,596,5550916998,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00035,2026-10-14T09:45:00,214,5551462704,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00036,2026-12-02T15:42:00,559,5552620450,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 99770 Amanda Loop Apt. 084."
+CALL-00037,2026-10-07T09:58:00,158,(555) 200-3791,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00038,2026-10-19T14:05:00,442,555.414.5868,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00039,2026-09-25T18:54:00,92,5552941318,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 86211 John River Suite 546."
+CALL-00040,2026-11-21T08:14:00,276,555.498.9413,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with maintenance.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00041,2026-12-08T08:11:00,382,5554680443,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 6793 Kevin Views."
+CALL-00042,2026-11-26T11:36:00,458,+1 555-586-5780,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00043,2026-09-21T09:27:00,297,5556518506,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00044,2026-11-11T15:14:00,424,555.627.2980,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 016 Bennett Mountains."
+CALL-00045,2026-12-05T10:47:00,458,+1 555-019-6556,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 021 Bruce Rue."
+CALL-00046,2026-11-06T09:01:00,151,+1 555-957-0154,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00047,2026-10-22T14:24:00,146,(555) 263-9821,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 180 Jason Ways Suite 401."
+CALL-00048,2026-11-15T09:23:00,317,(555) 602-6064,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00049,2026-10-02T12:00:00,465,+1 555-783-9084,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00050,2026-12-07T17:08:00,367,+1 555-946-4743,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00051,2026-10-25T12:47:00,562,(555) 386-9222,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00052,2026-10-11T15:51:00,358,5551712748,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 902 Smith Fords Apt. 614."
+CALL-00053,2026-09-24T15:38:00,550,555.414.5868,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00054,2026-12-13T16:38:00,147,5557034824,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00055,2026-09-16T09:16:00,287,(555) 858-8424,Dan,"Agent (Dan): Yeah, hello?
+Customer: Hi, I need help with heating repair.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00056,2026-12-12T16:09:00,413,5557109477,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00057,2026-09-29T10:22:00,379,+1 555-344-7134,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00058,2026-11-10T15:20:00,128,+1 555-167-1902,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00059,2026-12-10T10:59:00,309,(555) 764-8350,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00060,2026-10-14T14:40:00,248,(555) 263-9821,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00061,2026-10-10T15:37:00,499,555.047.0952,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 396 Reyes Streets."
+CALL-00062,2026-10-18T18:55:00,561,+1 555-771-0932,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 185 Connor Fort."
+CALL-00063,2026-10-25T09:15:00,372,5551138267,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00064,2026-10-02T17:24:00,493,(555) 991-1838,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00065,2026-10-08T13:53:00,521,5559361832,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 9996 Johnson Groves."
+CALL-00066,2026-11-10T15:10:00,144,5554997278,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00067,2026-10-21T10:49:00,528,555.165.6049,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 3586 Lopez Prairie Suite 194."
+CALL-00068,2026-09-28T18:48:00,313,+1 555-280-9885,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00069,2026-11-10T09:49:00,302,(555) 034-1316,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 114 Norman Tunnel."
+CALL-00070,2026-11-22T12:38:00,232,+1 555-178-1080,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00071,2026-11-19T18:52:00,157,(555) 228-4210,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00072,2026-10-01T10:15:00,209,+1 555-111-1615,Dan,"Agent (Dan): Yeah, hello?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00073,2026-12-04T14:24:00,522,5550196556,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 655 Christopher Inlet."
+CALL-00074,2026-09-15T09:46:00,529,+1 555-139-0053,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00075,2026-11-17T12:20:00,350,+1 555-710-1226,Dan,"Agent (Dan): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00076,2026-12-11T08:02:00,161,555.467.7378,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00077,2026-10-10T10:56:00,369,(555) 265-4235,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00078,2026-12-13T11:27:00,153,5552419049,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 4121 Ryan Point Suite 101."
+CALL-00079,2026-10-01T15:04:00,294,555.293.1839,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with ac repair.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00080,2026-10-02T14:49:00,196,(555) 957-0154,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 199 Shields Bridge Suite 661."
+CALL-00081,2026-10-12T09:57:00,162,(555) 944-0640,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00082,2026-10-02T11:17:00,146,(555) 111-1615,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 826 Dominic Hollow."
+CALL-00083,2026-11-04T12:41:00,115,(555) 481-7549,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00084,2026-09-24T16:56:00,72,+1 555-947-1746,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 2126 Fisher Orchard Apt. 543."
+CALL-00085,2026-10-07T15:49:00,134,5556513338,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00086,2026-09-22T14:32:00,353,555.586.5780,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 937 Derek Avenue Suite 596."
+CALL-00087,2026-10-04T16:20:00,460,5557434873,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00088,2026-11-09T09:29:00,116,+1 555-743-4873,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 5692 Flores Square Apt. 752."
+CALL-00089,2026-10-18T10:23:00,189,+1 555-081-2191,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00090,2026-11-21T09:16:00,138,555.124.9985,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 4793 Bennett Viaduct Suite 519."
+CALL-00091,2026-09-15T08:54:00,72,(555) 493-6899,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 828 Stephanie Mountain."
+CALL-00092,2026-10-25T12:52:00,139,+1 555-240-2681,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 4167 Cynthia Garden."
+CALL-00093,2026-10-24T13:05:00,527,5557379965,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with furnace install.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00094,2026-11-13T13:37:00,565,(555) 745-2991,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 266 Shane Rapid Suite 968."
+CALL-00095,2026-12-08T14:54:00,374,5554808613,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00096,2026-10-20T09:02:00,297,555.640.0524,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00097,2026-10-01T11:18:00,327,+1 555-047-0952,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 058 Daniel Gateway Suite 290."
+CALL-00098,2026-10-02T17:06:00,219,5552849877,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00099,2026-10-23T17:02:00,280,+1 555-699-9386,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 6101 Walker Summit Apt. 756."
+CALL-00100,2026-11-05T15:35:00,315,5555869261,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00101,2026-10-13T10:12:00,470,+1 555-699-9386,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 982 Cuevas Orchard Apt. 461."
+CALL-00102,2026-10-01T09:57:00,399,5551161559,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00103,2026-11-04T15:01:00,451,555.419.2832,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 254 Gibson Ford."
+CALL-00104,2026-11-15T08:05:00,346,555.946.4743,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00105,2026-10-16T18:51:00,79,555.178.1080,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00106,2026-11-26T16:20:00,457,+1 555-240-2681,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00107,2026-10-20T08:51:00,543,+1 555-991-1838,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 7177 Jones Cape Apt. 051."
+CALL-00108,2026-11-03T13:59:00,237,(555) 236-6299,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00109,2026-12-13T13:36:00,205,(555) 433-0365,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00110,2026-10-13T08:33:00,549,5559471746,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 382 Mark Meadow."
+CALL-00111,2026-10-03T09:54:00,598,+1 555-231-6658,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 62266 Jo Flat Suite 966."
+CALL-00112,2026-10-02T10:46:00,507,555.241.9049,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 334 Barbara Union."
+CALL-00113,2026-10-01T10:46:00,61,555.923.2260,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 5371 Lambert Overpass."
+CALL-00114,2026-10-27T09:15:00,415,+1 555-237-4740,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 696 Michael Vista Suite 924."
+CALL-00115,2026-10-29T12:50:00,170,5557109477,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 251 Kevin Falls."
+CALL-00116,2026-11-27T18:48:00,290,(555) 663-1931,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 286 Carlson Ports Suite 627."
+CALL-00117,2026-09-24T16:57:00,155,+1 555-465-7871,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 274 Jacob Ville."
+CALL-00118,2026-10-09T14:44:00,331,+1 555-498-9413,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 050 Taylor Via Suite 887."
+CALL-00119,2026-12-04T17:30:00,264,5551003309,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 767 Jackson Port Apt. 340."
+CALL-00120,2026-12-06T16:24:00,249,+1 555-694-5314,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00121,2026-10-13T12:36:00,123,(555) 491-9058,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 84279 Dunn Creek Apt. 485."
+CALL-00122,2026-11-20T14:34:00,546,(555) 280-9885,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 783 Garcia Village."
+CALL-00123,2026-10-06T11:51:00,257,(555) 512-5674,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with ac repair.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00124,2026-12-04T10:53:00,324,+1 555-419-2832,Dan,"Agent (Dan): Yeah, hello?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): We are busy right now. Call back later."
+CALL-00125,2026-10-26T12:33:00,529,5557711592,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 0745 Scott Crest."
+CALL-00126,2026-11-22T13:56:00,480,+1 555-533-9636,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 95962 Kristen Via."
+CALL-00127,2026-12-12T11:03:00,546,+1 555-946-4743,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 95849 Mario Squares."
+CALL-00128,2026-11-10T13:17:00,486,5552931839,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00129,2026-10-02T16:56:00,89,(555) 423-8849,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 9481 Sydney Turnpike Suite 042."
+CALL-00130,2026-11-18T14:40:00,186,5553056413,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 25367 Barbara Grove."
+CALL-00131,2026-12-12T09:18:00,88,555.720.4653,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00132,2026-10-13T18:14:00,271,+1 555-305-6413,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00133,2026-12-11T08:30:00,195,(555) 745-1712,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 7116 Neal Wells Suite 775."
+CALL-00134,2026-11-12T12:13:00,537,+1 555-205-3950,Carla,"Agent (Carla): Yeah, hello?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): We are busy right now. Call back later."
+CALL-00135,2026-12-08T13:35:00,349,+1 555-586-9261,Dan,"Agent (Dan): Thank you for calling CoolBreeze HVAC, this is Dan. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Dan): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Dan): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Dan): Great. What is the service address?
+Customer: 175 Laura Locks."
+CALL-00136,2026-09-22T17:25:00,387,(555) 615-9514,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 3745 Morgan Ports."
+CALL-00137,2026-10-09T13:46:00,287,555.698.4789,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00138,2026-12-08T16:11:00,360,5556120047,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 750 Cory Tunnel."
+CALL-00139,2026-10-24T14:50:00,399,+1 555-796-4053,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 12770 Harris Spurs Apt. 424."
+CALL-00140,2026-12-11T14:33:00,365,555.946.4743,Amy,"Agent (Amy): Yeah, hello?
+Customer: Hi, I need help with furnace install.
+Agent (Amy): We are busy right now. Call back later."
+CALL-00141,2026-11-26T15:09:00,383,(555) 953-7672,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with ac install.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00142,2026-10-25T18:03:00,64,555.455.0229,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please."
+CALL-00143,2026-11-05T14:30:00,452,5554519832,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse."
+CALL-00144,2026-11-21T11:01:00,64,(555) 475-2553,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00145,2026-11-29T12:10:00,126,5559232260,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with heating repair.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 541 Beck Run."
+CALL-00146,2026-10-09T10:58:00,473,5557735158,Ben,"Agent (Ben): Yeah, hello?
+Customer: Hi, I need help with heating repair.
+Agent (Ben): We are busy right now. Call back later."
+CALL-00147,2026-11-18T10:07:00,435,5552563421,Ben,"Agent (Ben): Thank you for calling CoolBreeze HVAC, this is Ben. How can I help?
+Customer: Hi, I need help with ac install.
+Agent (Ben): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Ben): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Ben): Great. What is the service address?
+Customer: 64361 Aaron Neck."
+CALL-00148,2026-11-10T14:07:00,318,555.651.3709,Amy,"Agent (Amy): Thank you for calling CoolBreeze HVAC, this is Amy. How can I help?
+Customer: Hi, I need help with ac repair.
+Agent (Amy): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Amy): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Amy): Great. What is the service address?
+Customer: 93870 Heather Viaduct."
+CALL-00149,2026-09-28T16:46:00,180,+1 555-651-3709,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with maintenance.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 2713 Davis Valley."
+CALL-00150,2026-11-17T11:44:00,552,+1 555-348-7401,Carla,"Agent (Carla): Thank you for calling CoolBreeze HVAC, this is Carla. How can I help?
+Customer: Hi, I need help with furnace install.
+Agent (Carla): Sorry to hear that. Can you tell me what is happening and how long it has been going on?
+Customer: It started a few days ago and it is getting worse.
+Agent (Carla): I can send a technician tomorrow morning. Should I book that for you?
+Customer: Yes please.
+Agent (Carla): Great. What is the service address?
+Customer: 55426 Darlene Springs."

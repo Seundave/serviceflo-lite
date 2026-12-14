@@ -1,0 +1,121 @@
+lead_id,created_at,source,service_wanted,contact_phone,status
+L-0001,2026-09-26T16:04:00,Google Ads,Heating repair,(555) 746-8723,contacted
+L-0002,2026-10-18T15:03:00,Google Ads,AC install,5553201632,lost
+L-0003,2026-12-10T13:27:00,Google Ads,AC repair,5551003309,new
+L-0004,2026-12-08T18:10:00,Referral,Heating repair,555.178.1080,lost
+L-0005,2026-09-26T13:52:00,Referral,AC install,5552366299,contacted
+L-0006,2026-10-19T14:44:00,Facebook,Furnace install,(555) 167-1902,new
+L-0007,2026-09-22T10:06:00,Facebook,Maintenance,555.293.1839,lost
+L-0008,2026-11-10T10:39:00,Facebook,Heating repair,5555869261,lost
+L-0009,2026-10-01T15:58:00,Facebook,AC repair,555.771.1592,contacted
+L-0010,2026-10-18T18:20:00,Google Ads,Maintenance,(555) 710-1226,lost
+L-0011,2026-10-28T16:33:00,Phone call,AC repair,555.612.0047,booked
+L-0012,2026-11-15T13:42:00,Facebook,AC install,5550196556,new
+L-0013,2026-11-18T15:54:00,Facebook,AC install,5550097882,booked
+L-0014,2026-10-15T13:17:00,Google Ads,Maintenance,(555) 231-6658,booked
+L-0015,2026-11-05T11:05:00,Facebook,Furnace install,555.663.1931,new
+L-0016,2026-11-11T13:07:00,Facebook,AC repair,5554887719,contacted
+L-0017,2026-11-25T16:00:00,Google Ads,Maintenance,+1 555-475-2553,lost
+L-0018,2026-10-11T18:42:00,Facebook,Heating repair,+1 555-499-7278,lost
+L-0019,2026-11-12T13:35:00,Phone call,Maintenance,555.923.2260,booked
+L-0020,2026-11-11T09:06:00,Website,AC repair,+1 555-232-7193,contacted
+L-0021,2026-10-22T16:33:00,Referral,AC repair,5555339421,lost
+L-0022,2026-10-02T14:06:00,Referral,Maintenance,(555) 947-1746,new
+L-0023,2026-10-12T15:52:00,Website,Heating repair,5552849877,booked
+L-0024,2026-12-05T18:37:00,Google Ads,Furnace install,555.764.8350,booked
+L-0025,2026-10-02T15:00:00,Phone call,AC repair,555.399.0490,lost
+L-0026,2026-11-19T10:44:00,Phone call,AC install,(555) 344-7134,new
+L-0027,2026-11-30T17:56:00,Referral,Maintenance,555.481.7549,contacted
+L-0028,2026-12-12T11:17:00,Facebook,Heating repair,+1 555-196-9379,contacted
+L-0029,2026-10-02T14:38:00,Phone call,Heating repair,+1 555-726-2473,booked
+L-0030,2026-12-04T11:12:00,Website,Maintenance,+1 555-263-9821,booked
+L-0031,2026-10-01T18:11:00,Phone call,Maintenance,+1 555-113-8267,booked
+L-0032,2026-10-30T16:30:00,Phone call,Maintenance,555.165.6049,booked
+L-0033,2026-10-21T14:51:00,Google Ads,Maintenance,5557034824,new
+L-0034,2026-09-21T18:03:00,Website,Heating repair,(555) 602-6064,lost
+L-0035,2026-10-17T10:53:00,Google Ads,Heating repair,(555) 796-4053,booked
+L-0036,2026-10-30T15:06:00,Phone call,Maintenance,(555) 034-1316,booked
+L-0037,2026-11-03T11:32:00,Referral,AC repair,555.499.7278,contacted
+L-0038,2026-10-25T16:03:00,Google Ads,Heating repair,(555) 773-5158,booked
+L-0039,2026-11-10T11:58:00,Referral,Maintenance,(555) 455-0229,booked
+L-0040,2026-10-22T15:11:00,Google Ads,AC install,(555) 841-2411,booked
+L-0041,2026-11-02T08:27:00,Referral,Maintenance,+1 555-738-2997,new
+L-0042,2026-10-17T08:21:00,Facebook,AC install,5551745961,new
+L-0043,2026-11-30T08:49:00,Phone call,Heating repair,555.231.6658,booked
+L-0044,2026-10-30T09:50:00,Referral,Maintenance,(555) 467-7378,lost
+L-0045,2026-09-23T16:10:00,Facebook,Maintenance,555.680.7154,new
+L-0046,2026-10-12T18:21:00,Referral,Heating repair,+1 555-533-1586,contacted
+L-0047,2026-12-03T16:30:00,Phone call,AC repair,5551111615,booked
+L-0048,2026-10-15T18:39:00,Phone call,AC install,5557109477,booked
+L-0049,2026-11-02T09:24:00,Referral,Maintenance,+1 555-231-6658,new
+L-0050,2026-11-01T16:51:00,Phone call,Furnace install,555.512.5674,new
+L-0051,2026-10-09T13:32:00,Google Ads,AC repair,(555) 745-1712,lost
+L-0052,2026-11-22T16:00:00,Google Ads,AC install,(555) 493-6899,lost
+L-0053,2026-09-28T11:34:00,Facebook,AC repair,(555) 885-6855,new
+L-0054,2026-10-27T08:05:00,Google Ads,AC repair,(555) 177-5891,booked
+L-0055,2026-09-24T17:52:00,Website,Heating repair,555.465.8404,contacted
+L-0056,2026-11-05T14:20:00,Google Ads,Furnace install,5559097439,booked
+L-0057,2026-12-03T09:48:00,Phone call,AC repair,5551456232,contacted
+L-0058,2026-09-28T12:50:00,Referral,Maintenance,5550659401,contacted
+L-0059,2026-11-02T14:52:00,Google Ads,Furnace install,(555) 435-2408,booked
+L-0060,2026-11-04T16:18:00,Website,Heating repair,+1 555-726-2473,lost
+L-0061,2026-11-24T16:09:00,Google Ads,AC repair,5553389083,booked
+L-0062,2026-11-22T16:05:00,Referral,AC install,+1 555-284-9877,contacted
+L-0063,2026-11-19T10:10:00,Website,AC install,+1 555-858-8424,new
+L-0064,2026-12-09T17:54:00,Google Ads,Maintenance,555.991.1838,booked
+L-0065,2026-10-22T18:04:00,Referral,AC repair,(555) 480-1845,booked
+L-0066,2026-10-27T13:08:00,Website,AC repair,+1 555-936-1832,booked
+L-0067,2026-10-25T15:28:00,Referral,Maintenance,+1 555-841-2411,booked
+L-0068,2026-11-26T17:23:00,Referral,Furnace install,(555) 430-9805,new
+L-0069,2026-10-13T18:27:00,Referral,Heating repair,(555) 019-6556,booked
+L-0070,2026-11-15T15:28:00,Referral,Heating repair,555.096.7054,booked
+L-0071,2026-12-06T17:05:00,Referral,AC install,(555) 543-5346,contacted
+L-0072,2026-09-24T09:57:00,Google Ads,Maintenance,5559440640,lost
+L-0073,2026-11-05T17:13:00,Google Ads,Maintenance,+1 555-187-0262,booked
+L-0074,2026-11-14T18:49:00,Website,Heating repair,555.480.8613,contacted
+L-0075,2026-11-29T12:08:00,Facebook,Maintenance,5554936899,contacted
+L-0076,2026-09-16T18:15:00,Phone call,AC install,(555) 065-9401,contacted
+L-0077,2026-11-26T17:42:00,Website,Furnace install,+1 555-247-5107,new
+L-0078,2026-11-16T11:04:00,Referral,Heating repair,(555) 165-6049,new
+L-0079,2026-11-20T13:24:00,Facebook,Furnace install,5556400524,new
+L-0080,2026-10-26T09:45:00,Phone call,Heating repair,+1 555-745-1712,booked
+L-0081,2026-10-07T14:41:00,Facebook,Heating repair,5555339636,booked
+L-0082,2026-10-13T16:25:00,Referral,Heating repair,555.663.1931,booked
+L-0083,2026-09-15T16:56:00,Website,Furnace install,(555) 386-9222,contacted
+L-0084,2026-12-06T12:13:00,Website,AC install,(555) 671-7565,contacted
+L-0085,2026-09-30T18:14:00,Facebook,Heating repair,5551775891,contacted
+L-0086,2026-11-15T11:37:00,Website,Furnace install,5550679740,contacted
+L-0087,2026-11-27T17:10:00,Website,Maintenance,5555667010,lost
+L-0088,2026-09-22T10:16:00,Website,Maintenance,555.602.6064,booked
+L-0089,2026-12-05T08:56:00,Referral,AC repair,(555) 755-8867,contacted
+L-0090,2026-11-15T10:14:00,Facebook,Maintenance,(555) 909-1334,booked
+L-0091,2026-10-08T17:42:00,Phone call,Heating repair,(555) 731-5851,booked
+L-0092,2026-11-12T17:37:00,Google Ads,AC install,555.627.2980,contacted
+L-0093,2026-09-17T11:33:00,Phone call,Furnace install,(555) 331-5098,booked
+L-0094,2026-11-14T17:38:00,Google Ads,Maintenance,5552475107,new
+L-0095,2026-10-01T17:34:00,Google Ads,Furnace install,555.481.7549,contacted
+L-0096,2026-12-13T16:27:00,Website,Furnace install,555.764.8350,contacted
+L-0097,2026-12-13T17:06:00,Facebook,AC install,+1 555-611-8367,contacted
+L-0098,2026-09-25T12:38:00,Phone call,Furnace install,+1 555-607-3375,new
+L-0099,2026-09-15T17:33:00,Google Ads,Maintenance,5552053950,contacted
+L-0100,2026-12-12T13:26:00,Referral,AC repair,(555) 640-0524,contacted
+L-0101,2026-10-17T12:54:00,Phone call,Furnace install,+1 555-174-5961,booked
+L-0102,2026-11-04T11:26:00,Phone call,Maintenance,555.796.4053,new
+L-0103,2026-11-25T15:16:00,Referral,Maintenance,+1 555-499-7278,booked
+L-0104,2026-10-02T18:07:00,Website,Furnace install,(555) 694-5314,new
+L-0105,2026-11-05T13:51:00,Phone call,Maintenance,5552787429,new
+L-0106,2026-09-15T09:52:00,Website,Furnace install,555.533.9421,new
+L-0107,2026-10-13T13:05:00,Phone call,AC repair,555.846.5648,lost
+L-0108,2026-12-02T18:33:00,Referral,Maintenance,5557379965,lost
+L-0109,2026-12-05T15:28:00,Google Ads,AC install,+1 555-543-5346,new
+L-0110,2026-11-19T16:44:00,Website,Maintenance,(555) 504-5562,booked
+L-0111,2026-10-15T18:00:00,Website,AC repair,+1 555-100-3309,booked
+L-0112,2026-12-09T14:25:00,Phone call,AC install,5557556464,booked
+L-0113,2026-09-26T16:18:00,Phone call,Maintenance,+1 555-916-6978,contacted
+L-0114,2026-10-13T17:12:00,Facebook,Furnace install,5556995777,contacted
+L-0115,2026-11-18T09:35:00,Google Ads,Maintenance,+1 555-454-9480,contacted
+L-0116,2026-11-19T12:56:00,Phone call,Maintenance,+1 555-105-1834,booked
+L-0117,2026-11-26T15:49:00,Website,Heating repair,555.663.1931,booked
+L-0118,2026-09-18T15:07:00,Referral,AC repair,555.586.5780,booked
+L-0119,2026-12-10T11:51:00,Referral,Furnace install,+1 555-533-1586,booked
+L-0120,2026-12-13T12:15:00,Referral,AC repair,555.338.9083,booked
